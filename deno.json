@@ -13,7 +13,7 @@
   },
   "imports": {
     "@needle-di/core": "jsr:@needle-di/core@1.2.1",
-    "hono": "jsr:@hono/hono@^5.0.0-rc.1",
+    "hono": "jsr:@hono/hono@^5.0.0",
     "@std/log": "jsr:@std/log@0.224.14"
   },
   "publish": {

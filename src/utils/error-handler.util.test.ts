@@ -64,18 +64,18 @@ test('errorHandler() maps unknown errors to a generic 500', async () => {
   assert.deepEqual(await response.json(), { error: 'Internal Server Error' });
 });
 
-test('errorHandler() runs after error middleware that calls next(), and gets non-Error throws wrapped by Hono', async () => {
+test('errorHandler() gets non-Error throws wrapped by Hono', async () => {
   const app = new Hono();
   const seen: unknown[] = [];
+  const handler = errorHandler();
 
   app.get('/', () => {
     throw 'boom';
   });
-  app.onError(async (c, next) => {
-    seen.push(c.error);
-    await next();
+  app.onError((err, c) => {
+    seen.push(err);
+    return handler(err, c);
   });
-  app.onError(errorHandler());
 
   const response = await app.request('/');
 

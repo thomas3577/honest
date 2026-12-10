@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- Requires Hono `^5.0.0` (stable) instead of `^5.0.0-rc.1`.
+- **Breaking:** Hono 5.0.0 reverted `onError()` to a single `(err, c)` handler, so `errorHandler()` and the `ErrorHandler` type are back to `(err: Error, c: Context) => Response`. `app.onError(errorHandler())` keeps working unchanged.
+
 ## [0.4.0-rc.1] - 2026-10-17
 
 Pre-release on Hono 5 (`5.0.0-rc.1`). The stable `latest` stays on `0.3.x` with Hono 4 until Hono 5 is stable.
