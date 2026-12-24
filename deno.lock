@@ -1,7 +1,7 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@hono/hono@^5.0.3": "5.0.3",
+    "jsr:@hono/hono@^5.0.4": "5.0.5",
     "jsr:@needle-di/core@1.2.1": "1.2.1",
     "jsr:@std/fmt@^1.0.5": "1.0.10",
     "jsr:@std/fs@^1.0.11": "1.0.24",
@@ -10,8 +10,8 @@
     "npm:@scalar/hono-api-reference@0.11.16": "0.11.16_hono@4.13.13"
   },
   "jsr": {
-    "@hono/hono@5.0.3": {
-      "integrity": "4eb0206bf0450fec6b0801dfb9e8dc31168378ef3b06bcce696074b6614366cf"
+    "@hono/hono@5.0.5": {
+      "integrity": "964e7dbae35eeefa8149f563426ef6d922ce5cba6c4555cd520f2273e5c4aecc"
     },
     "@needle-di/core@1.2.1": {
       "integrity": "fa6491594d66754f7793abba982a2ddba23eea9129ccdc7f6f66efcad1f56eb2"
@@ -94,7 +94,7 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@hono/hono@^5.0.3",
+      "jsr:@hono/hono@^5.0.4",
       "jsr:@needle-di/core@1.2.1",
       "jsr:@std/log@0.224.14"
     ]
